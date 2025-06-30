@@ -1,3 +1,6 @@
+
+
+https://github.com/SunNeurotron/Aletheia.git
 Página Principal: Home.md
 Welcome to the Aletheia Wiki!
 Esta Wiki es la documentación oficial y en profundidad de la plataforma de descubrimiento científico Aletheia. Aquí encontrarás explicaciones detalladas sobre la arquitectura del sistema, los principios de diseño, las guías de contribución y la hoja de ruta de desarrollo.
